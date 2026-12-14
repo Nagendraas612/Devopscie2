@@ -8,8 +8,8 @@
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <sonar.projectKey>simple-calculator</sonar.projectKey>
-    <sonar.projectName>Simple Calculator</sonar.projectName>
+    <sonar.projectKey>Simple-Calculator1</sonar.projectKey>
+    <sonar.projectName>Simple Calculator1</sonar.projectName>
     <sonar.host.url>http://localhost:9000</sonar.host.url>
   </properties>
   <dependencies>
